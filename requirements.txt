@@ -1,0 +1,10 @@
+pyyaml>=6.0
+requests>=2.31
+dnspython>=2.4
+urllib3>=2.0
+python-whois>=0.9
+geoip2>=4.8          # optional — falls back to ip-api.com if absent
+phonenumbers>=8.13
+beautifulsoup4>=4.12
+pycountry>=23.12     # optional — enriches country name from ISO code
+# No Jinja2 needed — HTML rendered with f-strings + Bootstrap 5 CDN

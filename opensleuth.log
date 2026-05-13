@@ -1,0 +1,1287 @@
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_creates_file0\report.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_auto_extension_json0\report.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_auto_extension_html0\report.html
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_auto_extension_text0\report.txt
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:02:53  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-0\test_returns_absolute_path0\report.json
+2026-05-14 02:02:54  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:02:54  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 17 platforms (timeout=5s)
+2026-05-14 02:02:54  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/johndoe)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/johndoe)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/johndoe/)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/johndoe)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/johndoe)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/johndoe)
+2026-05-14 02:02:55  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@johndoe)
+2026-05-14 02:02:56  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/johndoe)
+2026-05-14 02:02:56  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:02:56  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/johndoe)
+2026-05-14 02:02:59  INFO      opensleuth.modules.username — Flickr                UNKNOWN    (HTTP 502)
+2026-05-14 02:02:59  INFO      opensleuth.modules.username — Search complete for 'johndoe': 9/17 platforms returned a match.
+2026-05-14 02:02:59  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:02:59  INFO      opensleuth.modules.email — Starting email investigation for: a@b.com
+2026-05-14 02:02:59  INFO      opensleuth.modules.email — Format validation passed for a@b.com
+2026-05-14 02:02:59  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:02:59  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:03:02  WARNING   opensleuth.modules.email — emailrep request failed: HTTPSConnectionPool(host='emailrep.io', port=443): Max retries exceeded with url: /a@b.com (Caused by ResponseError('too many 429 error responses'))
+2026-05-14 02:03:02  INFO      opensleuth.modules.email — Email investigation complete for a@b.com — breaches=0 smtp_exists=None
+2026-05-14 02:03:02  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:03:02  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:03:02  INFO      opensleuth.modules.username — Starting username search for 'query' across 17 platforms (timeout=5s)
+2026-05-14 02:03:02  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/query/)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/query)
+2026-05-14 02:03:03  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:03:04  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/query)
+2026-05-14 02:03:04  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/query)
+2026-05-14 02:03:04  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://query.tumblr.com)
+2026-05-14 02:03:04  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@query)
+2026-05-14 02:03:04  INFO      opensleuth.modules.username — Search complete for 'query': 11/17 platforms returned a match.
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_creates_file0\report.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_auto_extension_json0\report.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_auto_extension_html0\report.html
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_auto_extension_text0\report.txt
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:03:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-1\test_returns_absolute_path0\report.json
+2026-05-14 02:03:49  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:03:49  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 17 platforms (timeout=5s)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/johndoe)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — Instagram             FOUND      (https://www.instagram.com/johndoe/)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/johndoe)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/johndoe/)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/johndoe)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:03:50  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/johndoe)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:03:51  INFO      opensleuth.modules.username — Search complete for 'johndoe': 11/17 platforms returned a match.
+2026-05-14 02:03:51  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:03:51  INFO      opensleuth.modules.email — Starting email investigation for: a@b.com
+2026-05-14 02:03:51  INFO      opensleuth.modules.email — Format validation passed for a@b.com
+2026-05-14 02:03:51  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:03:51  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:03:53  WARNING   opensleuth.modules.email — emailrep request failed: HTTPSConnectionPool(host='emailrep.io', port=443): Max retries exceeded with url: /a@b.com (Caused by ResponseError('too many 429 error responses'))
+2026-05-14 02:03:53  INFO      opensleuth.modules.email — Email investigation complete for a@b.com — breaches=0 smtp_exists=None
+2026-05-14 02:03:53  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:03:53  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:03:53  INFO      opensleuth.modules.username — Starting username search for 'query' across 17 platforms (timeout=5s)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/query)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/query)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/query)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/query)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/query)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/query/)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:03:54  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/query)
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/query)
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/query)
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://query.tumblr.com)
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@query)
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Search complete for 'query': 11/17 platforms returned a match.
+2026-05-14 02:03:55  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:03:55  INFO      opensleuth.modules.username — Starting username search for 'x' across 17 platforms (timeout=10s)
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/x)
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:03:56  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/x)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/x/)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (200 + error string 'The specified profile could not be found.')
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/x)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@x)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/x)
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Search complete for 'x': 6/17 platforms returned a match.
+2026-05-14 02:03:57  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:03:57  INFO      opensleuth.modules.username — Starting username search for 'x' across 17 platforms (timeout=10s)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/x)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/x)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/x/)
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (200 + error string 'The specified profile could not be found.')
+2026-05-14 02:03:58  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@x)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/x)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/x)
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Search complete for 'x': 6/17 platforms returned a match.
+2026-05-14 02:03:59  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:03:59  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:03:59  INFO      opensleuth.modules.username — Starting username search for 'x' across 17 platforms (timeout=10s)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/x)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/x)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — Instagram             UNKNOWN    (HTTP 429)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — LinkedIn              UNKNOWN    (HTTP 999)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (200 + error string 'Couldn't find this account')
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (200 + error string '404')
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — DeviantArt            UNKNOWN    (HTTP 403)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — Reddit                UNKNOWN    (HTTP 403)
+2026-05-14 02:04:00  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (200 + error string 'The specified profile could not be found.')
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/x/)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/x)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@x)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/x)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:01  INFO      opensleuth.modules.username — Search complete for 'x': 6/17 platforms returned a match.
+2026-05-14 02:04:01  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmp69l0liap.json
+2026-05-14 02:04:01  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmp69l0liap.json
+2026-05-14 02:04:01  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_creates_file0\report.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_auto_extension_json0\report.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_auto_extension_html0\report.html
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_auto_extension_text0\report.txt
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-2\test_returns_absolute_path0\report.json
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:04:49  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'query' to module 'email'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'query' to module 'domain'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'query' to module 'phone'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:49  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:04:49  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:49  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmpwnd4v0pv.json
+2026-05-14 02:04:49  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmpwnd4v0pv.json
+2026-05-14 02:04:49  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — WHOIS lookup failed for broken.example: lookup failed
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — python-whois not installed — WHOIS check skipped
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — dnspython not installed — DNS checks skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — PTR for 8.8.8.8 → dns.google
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — crt.sh: 3 unique subdomain(s) found for example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — crt.sh: 500 unique subdomain(s) found for example.com
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — crt.sh request timed out for example.com
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — crt.sh returned invalid JSON: bad json: line 1 column 1 (char 0)
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=1
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Starting domain/IP investigation: 8.8.8.8 (type=ip)
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Investigation complete for 8.8.8.8 — dns_types=0 subdomains=0
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.domain — WHOIS failed: whois broken
+2026-05-14 02:04:54  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=0
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — No MX record — domain nonexistent.invalid does not exist
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — HIBP: 2 breach(es) found for user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — HIBP: no breaches found for clean@example.com
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — HIBP: invalid API key
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — HIBP: rate-limited (retry after 1500)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — HIBP request failed: conn refused
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — emailrep: reputation=high suspicious=False references=10
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — emailrep: invalid email address
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — emailrep request failed: 
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Starting email investigation for: not-an-email
+2026-05-14 02:04:54  ERROR     opensleuth.modules.email — Invalid email format: not-an-email
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=1 smtp_exists=None
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:04:54  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:04:54  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'query' to module 'email'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'query' to module 'domain'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'query' to module 'phone'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:54  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:04:54  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmpznynds__.json
+2026-05-14 02:04:54  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmpznynds__.json
+2026-05-14 02:04:54  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed 9001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +12025550100 → +12025550100  type=FIXED_LINE_OR_MOBILE  valid=True  carrier=unknown
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +7 (900) 123-45-67 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — Phone number not possible: 000
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed 000 → +7000  type=UNKNOWN  valid=False  carrier=unknown
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_phone_number_xyz
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify: valid=True  carrier=MegaFon  line_type=mobile  location=None
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — numverify error 101: Invalid API key
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: not_a_number_xyz (default_region=RU)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_number_xyz
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:04:54  WARNING   opensleuth.modules.phone — WhoCallsMe scraping failed: scrape failed
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:04:54  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_creates_file0\report.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_auto_extension_json0\report.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_auto_extension_html0\report.html
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_auto_extension_text0\report.txt
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:04:54  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-3\test_returns_absolute_path0\report.json
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              FOUND      (https://example.com/johndoe)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (HTTP 410)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (200 + error string 'Page not found')
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (200 + error string 'page not found')
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — TestSite              TIMEOUT    (url=https://example.com/johndoe)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — TestSite              CONN ERROR ()
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              UNKNOWN    (HTTP 500)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TestSite              FOUND      (https://example.com/johndoe)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — UniqueTestPlatform    FOUND      (https://example.com/user)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Starting username search for 'testuser' across 17 platforms (timeout=5s)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Reddit                FOUND      (https://www.reddit.com/user/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Instagram             FOUND      (https://www.instagram.com/testuser/)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — YouTube               FOUND      (https://www.youtube.com/@testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — LinkedIn              FOUND      (https://www.linkedin.com/in/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TikTok                FOUND      (https://www.tiktok.com/@testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/testuser/)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://testuser.tumblr.com)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — DeviantArt            FOUND      (https://www.deviantart.com/testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@testuser)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Search complete for 'testuser': 17/17 platforms returned a match.
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 17 platforms (timeout=5s)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — GitHub                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Reddit                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitter / X           NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Instagram             NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitch                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Pinterest             NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — DeviantArt            NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — LinkedIn              NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Medium                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Flickr                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Search complete for 'johndoe': 0/17 platforms returned a match.
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Starting username search for 'popular' across 17 platforms (timeout=5s)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Reddit                FOUND      (https://www.reddit.com/user/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Instagram             FOUND      (https://www.instagram.com/popular/)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TikTok                FOUND      (https://www.tiktok.com/@popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — LinkedIn              FOUND      (https://www.linkedin.com/in/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — YouTube               FOUND      (https://www.youtube.com/@popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/popular/)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — DeviantArt            FOUND      (https://www.deviantart.com/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/popular)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://popular.tumblr.com)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Search complete for 'popular': 17/17 platforms returned a match.
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Starting username search for 'nobody_unique_xyz' across 17 platforms (timeout=5s)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — GitHub                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Reddit                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Instagram             NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitter / X           NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Twitch                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Pinterest             NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Medium                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — LinkedIn              NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — DeviantArt            NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Flickr                NOT FOUND  (HTTP 404)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Search complete for 'nobody_unique_xyz': 0/17 platforms returned a match.
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Starting username search for 'somebody' across 17 platforms (timeout=5s)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — GitHub                TIMEOUT    (url=https://github.com/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Reddit                TIMEOUT    (url=https://www.reddit.com/user/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Instagram             TIMEOUT    (url=https://www.instagram.com/somebody/)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Twitter / X           TIMEOUT    (url=https://twitter.com/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — TikTok                TIMEOUT    (url=https://www.tiktok.com/@somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — VK                    TIMEOUT    (url=https://vk.com/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — LinkedIn              TIMEOUT    (url=https://www.linkedin.com/in/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — SoundCloud            TIMEOUT    (url=https://soundcloud.com/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Keybase               TIMEOUT    (url=https://keybase.io/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Twitch                TIMEOUT    (url=https://www.twitch.tv/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — YouTube               TIMEOUT    (url=https://www.youtube.com/@somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — DeviantArt            TIMEOUT    (url=https://www.deviantart.com/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Medium                TIMEOUT    (url=https://medium.com/@somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Pinterest             TIMEOUT    (url=https://www.pinterest.com/somebody/)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Steam                 TIMEOUT    (url=https://steamcommunity.com/id/somebody)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Tumblr                TIMEOUT    (url=https://somebody.tumblr.com)
+2026-05-14 02:04:54  WARNING   opensleuth.modules.username — Flickr                TIMEOUT    (url=https://www.flickr.com/people/somebody)
+2026-05-14 02:04:54  INFO      opensleuth.modules.username — Search complete for 'somebody': 0/17 platforms returned a match.
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — WHOIS lookup failed for broken.example: lookup failed
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — python-whois not installed — WHOIS check skipped
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — dnspython not installed — DNS checks skipped
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — PTR for 8.8.8.8 → dns.google
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — crt.sh: 3 unique subdomain(s) found for example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — crt.sh: 500 unique subdomain(s) found for example.com
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — crt.sh request timed out for example.com
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — crt.sh returned invalid JSON: bad json: line 1 column 1 (char 0)
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=1
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Starting domain/IP investigation: 8.8.8.8 (type=ip)
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Investigation complete for 8.8.8.8 — dns_types=0 subdomains=0
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:09:02  WARNING   opensleuth.modules.domain — WHOIS failed: whois broken
+2026-05-14 02:09:02  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=0
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — No MX record — domain nonexistent.invalid does not exist
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — HIBP: 2 breach(es) found for user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — HIBP: no breaches found for clean@example.com
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — HIBP: invalid API key
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — HIBP: rate-limited (retry after 1500)
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — HIBP request failed: conn refused
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — emailrep: reputation=high suspicious=False references=10
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — emailrep: invalid email address
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — emailrep request failed: 
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Starting email investigation for: not-an-email
+2026-05-14 02:09:02  ERROR     opensleuth.modules.email — Invalid email format: not-an-email
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=1 smtp_exists=None
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:09:02  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:09:02  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:09:02  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'query' to module 'email'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'query' to module 'domain'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'query' to module 'phone'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:09:02  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:09:02  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:09:02  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmpd3hc9cza.json
+2026-05-14 02:09:02  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmpd3hc9cza.json
+2026-05-14 02:09:02  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed 9001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +12025550100 → +12025550100  type=FIXED_LINE_OR_MOBILE  valid=True  carrier=unknown
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +7 (900) 123-45-67 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — Phone number not possible: 000
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed 000 → +7000  type=UNKNOWN  valid=False  carrier=unknown
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_phone_number_xyz
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify: valid=True  carrier=MegaFon  line_type=mobile  location=None
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — numverify error 101: Invalid API key
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: not_a_number_xyz (default_region=RU)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_number_xyz
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:09:03  WARNING   opensleuth.modules.phone — WhoCallsMe scraping failed: scrape failed
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:09:03  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_creates_file0\report.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_auto_extension_json0\report.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_auto_extension_html0\report.html
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_auto_extension_text0\report.txt
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:09:03  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-4\test_returns_absolute_path0\report.json
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              FOUND      (https://example.com/johndoe)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (HTTP 410)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (200 + error string 'Page not found')
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              NOT FOUND  (200 + error string 'page not found')
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — TestSite              TIMEOUT    (url=https://example.com/johndoe)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — TestSite              CONN ERROR ()
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              UNKNOWN    (HTTP 500)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TestSite              FOUND      (https://example.com/johndoe)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — UniqueTestPlatform    FOUND      (https://example.com/user)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Starting username search for 'testuser' across 17 platforms (timeout=5s)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Reddit                FOUND      (https://www.reddit.com/user/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Instagram             FOUND      (https://www.instagram.com/testuser/)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TikTok                FOUND      (https://www.tiktok.com/@testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/testuser/)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — YouTube               FOUND      (https://www.youtube.com/@testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://testuser.tumblr.com)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — LinkedIn              FOUND      (https://www.linkedin.com/in/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — DeviantArt            FOUND      (https://www.deviantart.com/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/testuser)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Search complete for 'testuser': 17/17 platforms returned a match.
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 17 platforms (timeout=5s)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — GitHub                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Reddit                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitter / X           NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Instagram             NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitch                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — LinkedIn              NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Pinterest             NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Medium                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Flickr                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — DeviantArt            NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Search complete for 'johndoe': 0/17 platforms returned a match.
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Starting username search for 'popular' across 17 platforms (timeout=5s)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — GitHub                FOUND      (https://github.com/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Reddit                FOUND      (https://www.reddit.com/user/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Instagram             FOUND      (https://www.instagram.com/popular/)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TikTok                FOUND      (https://www.tiktok.com/@popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitter / X           FOUND      (https://twitter.com/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — YouTube               FOUND      (https://www.youtube.com/@popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitch                FOUND      (https://www.twitch.tv/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Pinterest             FOUND      (https://www.pinterest.com/popular/)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — VK                    FOUND      (https://vk.com/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — SoundCloud            FOUND      (https://soundcloud.com/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — LinkedIn              FOUND      (https://www.linkedin.com/in/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Keybase               FOUND      (https://keybase.io/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Medium                FOUND      (https://medium.com/@popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — DeviantArt            FOUND      (https://www.deviantart.com/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Steam                 FOUND      (https://steamcommunity.com/id/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Tumblr                FOUND      (https://popular.tumblr.com)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Flickr                FOUND      (https://www.flickr.com/people/popular)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Search complete for 'popular': 17/17 platforms returned a match.
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Starting username search for 'nobody_unique_xyz' across 17 platforms (timeout=5s)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — GitHub                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Reddit                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Instagram             NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitter / X           NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Twitch                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — LinkedIn              NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — YouTube               NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Pinterest             NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — DeviantArt            NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — VK                    NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — SoundCloud            NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Steam                 NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Tumblr                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — TikTok                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Medium                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Keybase               NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Flickr                NOT FOUND  (HTTP 404)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Search complete for 'nobody_unique_xyz': 0/17 platforms returned a match.
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Starting username search for 'somebody' across 17 platforms (timeout=5s)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — GitHub                TIMEOUT    (url=https://github.com/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Reddit                TIMEOUT    (url=https://www.reddit.com/user/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Twitter / X           TIMEOUT    (url=https://twitter.com/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Instagram             TIMEOUT    (url=https://www.instagram.com/somebody/)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — YouTube               TIMEOUT    (url=https://www.youtube.com/@somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — TikTok                TIMEOUT    (url=https://www.tiktok.com/@somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Twitch                TIMEOUT    (url=https://www.twitch.tv/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — SoundCloud            TIMEOUT    (url=https://soundcloud.com/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Steam                 TIMEOUT    (url=https://steamcommunity.com/id/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Pinterest             TIMEOUT    (url=https://www.pinterest.com/somebody/)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — DeviantArt            TIMEOUT    (url=https://www.deviantart.com/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Keybase               TIMEOUT    (url=https://keybase.io/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — LinkedIn              TIMEOUT    (url=https://www.linkedin.com/in/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Medium                TIMEOUT    (url=https://medium.com/@somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — VK                    TIMEOUT    (url=https://vk.com/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Flickr                TIMEOUT    (url=https://www.flickr.com/people/somebody)
+2026-05-14 02:09:03  WARNING   opensleuth.modules.username — Tumblr                TIMEOUT    (url=https://somebody.tumblr.com)
+2026-05-14 02:09:03  INFO      opensleuth.modules.username — Search complete for 'somebody': 0/17 platforms returned a match.
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — WHOIS lookup failed for broken.example: lookup failed
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — python-whois not installed — WHOIS check skipped
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — dnspython not installed — DNS checks skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — PTR for 8.8.8.8 → dns.google
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — crt.sh: 3 unique subdomain(s) found for example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — crt.sh: 500 unique subdomain(s) found for example.com
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — crt.sh request timed out for example.com
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — crt.sh returned invalid JSON: bad json: line 1 column 1 (char 0)
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=1
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Starting domain/IP investigation: 8.8.8.8 (type=ip)
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Investigation complete for 8.8.8.8 — dns_types=0 subdomains=0
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.domain — WHOIS failed: whois broken
+2026-05-14 02:20:14  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=0
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — No MX record — domain nonexistent.invalid does not exist
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — HIBP: 2 breach(es) found for user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — HIBP: no breaches found for clean@example.com
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — HIBP: invalid API key
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — HIBP: rate-limited (retry after 1500)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — HIBP request failed: conn refused
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — emailrep: reputation=high suspicious=False references=10
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — emailrep: invalid email address
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — emailrep request failed: 
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Starting email investigation for: not-an-email
+2026-05-14 02:20:14  ERROR     opensleuth.modules.email — Invalid email format: not-an-email
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=1 smtp_exists=None
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:14  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:20:14  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'query' to module 'email'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'query' to module 'domain'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'query' to module 'phone'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:14  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:20:14  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmpi1j7zhnp.json
+2026-05-14 02:20:14  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmpi1j7zhnp.json
+2026-05-14 02:20:14  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed 9001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +12025550100 → +12025550100  type=FIXED_LINE_OR_MOBILE  valid=True  carrier=unknown
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +7 (900) 123-45-67 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — Phone number not possible: 000
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed 000 → +7000  type=UNKNOWN  valid=False  carrier=unknown
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_phone_number_xyz
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify: valid=True  carrier=MegaFon  line_type=mobile  location=None
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — numverify error 101: Invalid API key
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: not_a_number_xyz (default_region=RU)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_number_xyz
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:14  WARNING   opensleuth.modules.phone — WhoCallsMe scraping failed: scrape failed
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:14  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_creates_file0\report.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_auto_extension_json0\report.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_auto_extension_html0\report.html
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_auto_extension_text0\report.txt
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:20:14  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-5\test_returns_absolute_path0\report.json
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — TestSite                  TIMEOUT    (url=https://example.com/johndoe)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — TestSite                  CONN ERROR ()
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Starting username search for 'testuser' across 72 platforms (timeout=5s)
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 72 platforms (timeout=5s)
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Starting username search for 'popular' across 72 platforms (timeout=5s)
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Starting username search for 'nobody_unique_xyz' across 72 platforms (timeout=5s)
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Starting username search for 'somebody' across 72 platforms (timeout=5s)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — GitHub                    TIMEOUT    (url=https://github.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — GitLab                    TIMEOUT    (url=https://gitlab.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Twitter / X               TIMEOUT    (url=https://twitter.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Bitbucket                 TIMEOUT    (url=https://bitbucket.org/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — YouTube                   TIMEOUT    (url=https://www.youtube.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Twitch                    TIMEOUT    (url=https://www.twitch.tv/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Instagram                 TIMEOUT    (url=https://www.instagram.com/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — TikTok                    TIMEOUT    (url=https://www.tiktok.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Reddit                    TIMEOUT    (url=https://www.reddit.com/user/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — LinkedIn                  TIMEOUT    (url=https://www.linkedin.com/in/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Threads                   TIMEOUT    (url=https://www.threads.net/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Pinterest                 TIMEOUT    (url=https://www.pinterest.com/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Snapchat                  TIMEOUT    (url=https://www.snapchat.com/add/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Telegram                  TIMEOUT    (url=https://t.me/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — VK                        TIMEOUT    (url=https://vk.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Keybase                   TIMEOUT    (url=https://keybase.io/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — ProductHunt               TIMEOUT    (url=https://www.producthunt.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Ask.fm                    TIMEOUT    (url=https://ask.fm/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — dev.to                    TIMEOUT    (url=https://dev.to/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — PyPI                      TIMEOUT    (url=https://pypi.org/user/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Tumblr                    TIMEOUT    (url=https://somebody.tumblr.com)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Myspace                   TIMEOUT    (url=https://myspace.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — HuggingFace               TIMEOUT    (url=https://huggingface.co/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Mastodon                  TIMEOUT    (url=https://mastodon.social/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Steam                     TIMEOUT    (url=https://steamcommunity.com/id/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — OK.ru                     TIMEOUT    (url=https://ok.ru/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — npm                       TIMEOUT    (url=https://www.npmjs.com/~somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Livejournal               TIMEOUT    (url=https://somebody.livejournal.com)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — HackerNews                TIMEOUT    (url=https://news.ycombinator.com/user?id=somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — DockerHub                 TIMEOUT    (url=https://hub.docker.com/u/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — CodePen                   TIMEOUT    (url=https://codepen.io/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Replit                    TIMEOUT    (url=https://replit.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — LeetCode                  TIMEOUT    (url=https://leetcode.com/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Pastebin                  TIMEOUT    (url=https://pastebin.com/u/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Speakerdeck               TIMEOUT    (url=https://speakerdeck.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Flickr                    TIMEOUT    (url=https://www.flickr.com/people/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Mixcloud                  TIMEOUT    (url=https://www.mixcloud.com/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — ArtStation                TIMEOUT    (url=https://www.artstation.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — CodeWars                  TIMEOUT    (url=https://www.codewars.com/users/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Last.fm                   TIMEOUT    (url=https://www.last.fm/user/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Kaggle                    TIMEOUT    (url=https://www.kaggle.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Dailymotion               TIMEOUT    (url=https://www.dailymotion.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Bandcamp                  TIMEOUT    (url=https://bandcamp.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — SoundCloud                TIMEOUT    (url=https://soundcloud.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — DeviantArt                TIMEOUT    (url=https://www.deviantart.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Vimeo                     TIMEOUT    (url=https://vimeo.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Rumble                    TIMEOUT    (url=https://rumble.com/user/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — WordPress.com             TIMEOUT    (url=https://somebody.wordpress.com)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Substack                  TIMEOUT    (url=https://substack.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Unsplash                  TIMEOUT    (url=https://unsplash.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Imgur                     TIMEOUT    (url=https://imgur.com/user/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Medium                    TIMEOUT    (url=https://medium.com/@somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Dribbble                  TIMEOUT    (url=https://dribbble.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Chess.com                 TIMEOUT    (url=https://www.chess.com/member/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — About.me                  TIMEOUT    (url=https://about.me/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Behance                   TIMEOUT    (url=https://www.behance.net/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — PSNProfiles               TIMEOUT    (url=https://psnprofiles.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — osu!                      TIMEOUT    (url=https://osu.ppy.sh/users/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Patreon                   TIMEOUT    (url=https://www.patreon.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Fiverr                    TIMEOUT    (url=https://www.fiverr.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Quora                     TIMEOUT    (url=https://www.quora.com/profile/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Letterboxd                TIMEOUT    (url=https://letterboxd.com/somebody/)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — SlideShare                TIMEOUT    (url=https://www.slideshare.net/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Duolingo                  TIMEOUT    (url=https://www.duolingo.com/profile/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Untappd                   TIMEOUT    (url=https://untappd.com/user/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Etsy                      TIMEOUT    (url=https://www.etsy.com/shop/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Kickstarter               TIMEOUT    (url=https://www.kickstarter.com/profile/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Gravatar                  TIMEOUT    (url=https://en.gravatar.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Goodreads                 TIMEOUT    (url=https://www.goodreads.com/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Lichess                   TIMEOUT    (url=https://lichess.org/@/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — Trakt.tv                  TIMEOUT    (url=https://trakt.tv/users/somebody)
+2026-05-14 02:20:14  WARNING   opensleuth.modules.username — AngelList                 TIMEOUT    (url=https://wellfound.com/u/somebody)
+2026-05-14 02:20:14  INFO      opensleuth.modules.username — Search complete for 'somebody': 0/72 platforms returned a match.
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — WHOIS: registrar=Test Registrar Inc.  created=2000-01-01T00:00:00  expires=2030-01-01T00:00:00
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — WHOIS lookup failed for broken.example: lookup failed
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — python-whois not installed — WHOIS check skipped
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — dnspython not installed — DNS checks skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — PTR for 8.8.8.8 → dns.google
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — crt.sh: 3 unique subdomain(s) found for example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — crt.sh: 500 unique subdomain(s) found for example.com
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — crt.sh request timed out for example.com
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — crt.sh returned invalid JSON: bad json: line 1 column 1 (char 0)
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=1
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Starting domain/IP investigation: 8.8.8.8 (type=ip)
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Investigation complete for 8.8.8.8 — dns_types=0 subdomains=0
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Starting domain/IP investigation: example.com (type=domain)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.domain — WHOIS failed: whois broken
+2026-05-14 02:20:45  INFO      opensleuth.modules.domain — Investigation complete for example.com — dns_types=0 subdomains=0
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — No MX record — domain nonexistent.invalid does not exist
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — dnspython not installed — skipping MX check
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — HIBP: 2 breach(es) found for user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — HIBP: no breaches found for clean@example.com
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — HIBP: invalid API key
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — HIBP: rate-limited (retry after 1500)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — HIBP request failed: conn refused
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — emailrep: reputation=high suspicious=False references=10
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — emailrep: invalid email address
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — emailrep request failed: 
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Starting email investigation for: not-an-email
+2026-05-14 02:20:45  ERROR     opensleuth.modules.email — Invalid email format: not-an-email
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=1 smtp_exists=None
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Starting email investigation for: user@example.com
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Format validation passed for user@example.com
+2026-05-14 02:20:45  WARNING   opensleuth.modules.email — HIBP API key not configured — breach check skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.email — Email investigation complete for user@example.com — breaches=0 smtp_exists=None
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'johndoe' to module 'username'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'a@b.com' to module 'email'
+2026-05-14 02:20:45  ERROR     opensleuth.main — Unknown module: nonexistent
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'query' to module 'username'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'query' to module 'email'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'query' to module 'domain'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'query' to module 'phone'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:45  ERROR     opensleuth.main — Fatal error: boom
+2026-05-14 02:20:45  INFO      opensleuth.main — Dispatching query 'x' to module 'username'
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\tmpz2qz6tow.json
+2026-05-14 02:20:45  INFO      opensleuth.main — Saved report → C:\Users\WhySkyDie\AppData\Local\Temp\tmpz2qz6tow.json
+2026-05-14 02:20:45  WARNING   opensleuth.main — --open has no effect unless --format html is used
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed 9001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +12025550100 → +12025550100  type=FIXED_LINE_OR_MOBILE  valid=True  carrier=unknown
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +7 (900) 123-45-67 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — Phone number not possible: 000
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed 000 → +7000  type=UNKNOWN  valid=False  carrier=unknown
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_phone_number_xyz
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify: valid=True  carrier=MegaFon  line_type=mobile  location=None
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — numverify error 101: Invalid API key
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — numverify request failed: 
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: not_a_number_xyz (default_region=RU)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — Could not parse phone number: not_a_number_xyz
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Starting phone investigation for: +79001234567 (default_region=RU)
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Parsed +79001234567 → +79001234567  type=MOBILE  valid=True  carrier=Tele2
+2026-05-14 02:20:45  WARNING   opensleuth.modules.phone — WhoCallsMe scraping failed: scrape failed
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — numverify API key not configured — carrier lookup skipped
+2026-05-14 02:20:45  INFO      opensleuth.modules.phone — Phone investigation complete for +79001234567 — reviews=0 numverify=skipped
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_creates_file0\report.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_auto_extension_json0\report.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_auto_extension_html0\report.html
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_auto_extension_text0\report.txt
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_reports_dir_applied_for_b0\report.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_reports_dir_not_applied_w0\sub\report.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_creates_parent_dirs0\a\b\c\report.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_file_content_is_valid_jso0\out.json
+2026-05-14 02:20:45  INFO      opensleuth.utils.reporter — Report written → C:\Users\WhySkyDie\AppData\Local\Temp\pytest-of-WhySkyDie\pytest-6\test_returns_absolute_path0\report.json
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  FOUND      (https://example.com/johndoe)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  NOT FOUND  (HTTP 410)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  NOT FOUND  (200 + 'Page not found')
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  NOT FOUND  (200 + 'page not found')
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — TestSite                  TIMEOUT    (url=https://example.com/johndoe)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — TestSite                  CONN ERROR ()
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  UNKNOWN    (HTTP 500)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TestSite                  FOUND      (https://example.com/johndoe)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — UniqueTestPlatform        FOUND      (https://example.com/user)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Starting username search for 'testuser' across 72 platforms (timeout=5s)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitHub                    FOUND      (https://github.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitLab                    FOUND      (https://gitlab.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitter / X               FOUND      (https://twitter.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Instagram                 FOUND      (https://www.instagram.com/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — YouTube                   FOUND      (https://www.youtube.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bitbucket                 FOUND      (https://bitbucket.org/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pinterest                 FOUND      (https://www.pinterest.com/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LinkedIn                  FOUND      (https://www.linkedin.com/in/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — VK                        FOUND      (https://vk.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Reddit                    FOUND      (https://www.reddit.com/user/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitch                    FOUND      (https://www.twitch.tv/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TikTok                    FOUND      (https://www.tiktok.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Telegram                  FOUND      (https://t.me/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mastodon                  FOUND      (https://mastodon.social/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Tumblr                    FOUND      (https://testuser.tumblr.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Myspace                   FOUND      (https://myspace.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Keybase                   FOUND      (https://keybase.io/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — npm                       FOUND      (https://www.npmjs.com/~testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PyPI                      FOUND      (https://pypi.org/user/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HuggingFace               FOUND      (https://huggingface.co/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Threads                   FOUND      (https://www.threads.net/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Ask.fm                    FOUND      (https://ask.fm/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Snapchat                  FOUND      (https://www.snapchat.com/add/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Livejournal               FOUND      (https://testuser.livejournal.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — dev.to                    FOUND      (https://dev.to/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — OK.ru                     FOUND      (https://ok.ru/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HackerNews                FOUND      (https://news.ycombinator.com/user?id=testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodeWars                  FOUND      (https://www.codewars.com/users/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DockerHub                 FOUND      (https://hub.docker.com/u/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kaggle                    FOUND      (https://www.kaggle.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodePen                   FOUND      (https://codepen.io/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ProductHunt               FOUND      (https://www.producthunt.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LeetCode                  FOUND      (https://leetcode.com/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Steam                     FOUND      (https://steamcommunity.com/id/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Replit                    FOUND      (https://replit.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Speakerdeck               FOUND      (https://speakerdeck.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pastebin                  FOUND      (https://pastebin.com/u/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Flickr                    FOUND      (https://www.flickr.com/people/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bandcamp                  FOUND      (https://bandcamp.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ArtStation                FOUND      (https://www.artstation.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Last.fm                   FOUND      (https://www.last.fm/user/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Unsplash                  FOUND      (https://unsplash.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dailymotion               FOUND      (https://www.dailymotion.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Medium                    FOUND      (https://medium.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SoundCloud                FOUND      (https://soundcloud.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DeviantArt                FOUND      (https://www.deviantart.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Behance                   FOUND      (https://www.behance.net/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mixcloud                  FOUND      (https://www.mixcloud.com/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dribbble                  FOUND      (https://dribbble.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Imgur                     FOUND      (https://imgur.com/user/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Rumble                    FOUND      (https://rumble.com/user/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Vimeo                     FOUND      (https://vimeo.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Substack                  FOUND      (https://substack.com/@testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Patreon                   FOUND      (https://www.patreon.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — About.me                  FOUND      (https://about.me/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Letterboxd                FOUND      (https://letterboxd.com/testuser/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Gravatar                  FOUND      (https://en.gravatar.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Quora                     FOUND      (https://www.quora.com/profile/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — AngelList                 FOUND      (https://wellfound.com/u/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Lichess                   FOUND      (https://lichess.org/@/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SlideShare                FOUND      (https://www.slideshare.net/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PSNProfiles               FOUND      (https://psnprofiles.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Goodreads                 FOUND      (https://www.goodreads.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — WordPress.com             FOUND      (https://testuser.wordpress.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Untappd                   FOUND      (https://untappd.com/user/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Chess.com                 FOUND      (https://www.chess.com/member/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — osu!                      FOUND      (https://osu.ppy.sh/users/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Fiverr                    FOUND      (https://www.fiverr.com/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kickstarter               FOUND      (https://www.kickstarter.com/profile/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Duolingo                  FOUND      (https://www.duolingo.com/profile/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Trakt.tv                  FOUND      (https://trakt.tv/users/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Etsy                      FOUND      (https://www.etsy.com/shop/testuser)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Search complete for 'testuser': 72/72 platforms returned a match.
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Starting username search for 'johndoe' across 72 platforms (timeout=5s)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitHub                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitLab                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Instagram                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitter / X               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bitbucket                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TikTok                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Reddit                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — YouTube                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pinterest                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitch                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Snapchat                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LinkedIn                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Tumblr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mastodon                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — OK.ru                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Threads                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Keybase                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — npm                       NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — VK                        NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Livejournal               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HuggingFace               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — dev.to                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Myspace                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodePen                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Telegram                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Ask.fm                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PyPI                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Steam                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HackerNews                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DockerHub                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ProductHunt               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LeetCode                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Last.fm                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dailymotion               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodeWars                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Speakerdeck               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pastebin                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SoundCloud                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ArtStation                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mixcloud                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kaggle                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Replit                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Medium                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Rumble                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Substack                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — About.me                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bandcamp                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dribbble                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Behance                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Unsplash                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Imgur                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Vimeo                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — WordPress.com             NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Flickr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DeviantArt                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Patreon                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Gravatar                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — AngelList                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Fiverr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Chess.com                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — osu!                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Duolingo                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Goodreads                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Letterboxd                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Untappd                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Quora                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SlideShare                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Lichess                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PSNProfiles               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Etsy                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kickstarter               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Trakt.tv                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Search complete for 'johndoe': 0/72 platforms returned a match.
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Starting username search for 'popular' across 72 platforms (timeout=5s)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitHub                    FOUND      (https://github.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitLab                    FOUND      (https://gitlab.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitter / X               FOUND      (https://twitter.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bitbucket                 FOUND      (https://bitbucket.org/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TikTok                    FOUND      (https://www.tiktok.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Instagram                 FOUND      (https://www.instagram.com/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitch                    FOUND      (https://www.twitch.tv/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — VK                        FOUND      (https://vk.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pinterest                 FOUND      (https://www.pinterest.com/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LinkedIn                  FOUND      (https://www.linkedin.com/in/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — YouTube                   FOUND      (https://www.youtube.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Myspace                   FOUND      (https://myspace.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Livejournal               FOUND      (https://popular.livejournal.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Ask.fm                    FOUND      (https://ask.fm/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — OK.ru                     FOUND      (https://ok.ru/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Snapchat                  FOUND      (https://www.snapchat.com/add/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mastodon                  FOUND      (https://mastodon.social/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Reddit                    FOUND      (https://www.reddit.com/user/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Telegram                  FOUND      (https://t.me/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PyPI                      FOUND      (https://pypi.org/user/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Threads                   FOUND      (https://www.threads.net/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HackerNews                FOUND      (https://news.ycombinator.com/user?id=popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DockerHub                 FOUND      (https://hub.docker.com/u/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Keybase                   FOUND      (https://keybase.io/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Steam                     FOUND      (https://steamcommunity.com/id/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — dev.to                    FOUND      (https://dev.to/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — npm                       FOUND      (https://www.npmjs.com/~popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Tumblr                    FOUND      (https://popular.tumblr.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HuggingFace               FOUND      (https://huggingface.co/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ProductHunt               FOUND      (https://www.producthunt.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodeWars                  FOUND      (https://www.codewars.com/users/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bandcamp                  FOUND      (https://bandcamp.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LeetCode                  FOUND      (https://leetcode.com/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kaggle                    FOUND      (https://www.kaggle.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Replit                    FOUND      (https://replit.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Speakerdeck               FOUND      (https://speakerdeck.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mixcloud                  FOUND      (https://www.mixcloud.com/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SoundCloud                FOUND      (https://soundcloud.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodePen                   FOUND      (https://codepen.io/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dribbble                  FOUND      (https://dribbble.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Unsplash                  FOUND      (https://unsplash.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pastebin                  FOUND      (https://pastebin.com/u/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dailymotion               FOUND      (https://www.dailymotion.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Rumble                    FOUND      (https://rumble.com/user/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Imgur                     FOUND      (https://imgur.com/user/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — About.me                  FOUND      (https://about.me/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Behance                   FOUND      (https://www.behance.net/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Last.fm                   FOUND      (https://www.last.fm/user/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Vimeo                     FOUND      (https://vimeo.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Chess.com                 FOUND      (https://www.chess.com/member/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Flickr                    FOUND      (https://www.flickr.com/people/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Substack                  FOUND      (https://substack.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Patreon                   FOUND      (https://www.patreon.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Medium                    FOUND      (https://medium.com/@popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DeviantArt                FOUND      (https://www.deviantart.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — WordPress.com             FOUND      (https://popular.wordpress.com)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Gravatar                  FOUND      (https://en.gravatar.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Quora                     FOUND      (https://www.quora.com/profile/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Lichess                   FOUND      (https://lichess.org/@/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ArtStation                FOUND      (https://www.artstation.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Fiverr                    FOUND      (https://www.fiverr.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PSNProfiles               FOUND      (https://psnprofiles.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Goodreads                 FOUND      (https://www.goodreads.com/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Letterboxd                FOUND      (https://letterboxd.com/popular/)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Trakt.tv                  FOUND      (https://trakt.tv/users/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — AngelList                 FOUND      (https://wellfound.com/u/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kickstarter               FOUND      (https://www.kickstarter.com/profile/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — osu!                      FOUND      (https://osu.ppy.sh/users/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Duolingo                  FOUND      (https://www.duolingo.com/profile/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Untappd                   FOUND      (https://untappd.com/user/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SlideShare                FOUND      (https://www.slideshare.net/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Etsy                      FOUND      (https://www.etsy.com/shop/popular)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Search complete for 'popular': 72/72 platforms returned a match.
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Starting username search for 'nobody_unique_xyz' across 72 platforms (timeout=5s)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitHub                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — GitLab                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitter / X               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Instagram                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bitbucket                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — TikTok                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Reddit                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LinkedIn                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — YouTube                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Twitch                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — VK                        NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Snapchat                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pinterest                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Tumblr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Threads                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mastodon                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Ask.fm                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — OK.ru                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — npm                       NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Myspace                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Keybase                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HackerNews                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Telegram                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodePen                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Livejournal               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kaggle                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ProductHunt               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DockerHub                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — HuggingFace               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Steam                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PyPI                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — CodeWars                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — LeetCode                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — dev.to                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Replit                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dailymotion               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Rumble                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SoundCloud                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — ArtStation                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Dribbble                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Last.fm                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Speakerdeck               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Unsplash                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Flickr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Medium                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Behance                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Bandcamp                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Vimeo                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Mixcloud                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Pastebin                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Imgur                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — DeviantArt                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Substack                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Patreon                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — PSNProfiles               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — WordPress.com             NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Gravatar                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Quora                     NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Chess.com                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Lichess                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — osu!                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Kickstarter               NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Letterboxd                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — About.me                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Trakt.tv                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — SlideShare                NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Duolingo                  NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Goodreads                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Fiverr                    NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Untappd                   NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Etsy                      NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — AngelList                 NOT FOUND  (HTTP 404)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Search complete for 'nobody_unique_xyz': 0/72 platforms returned a match.
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Starting username search for 'somebody' across 72 platforms (timeout=5s)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — GitHub                    TIMEOUT    (url=https://github.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — GitLab                    TIMEOUT    (url=https://gitlab.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Twitter / X               TIMEOUT    (url=https://twitter.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Instagram                 TIMEOUT    (url=https://www.instagram.com/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Bitbucket                 TIMEOUT    (url=https://bitbucket.org/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — TikTok                    TIMEOUT    (url=https://www.tiktok.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — YouTube                   TIMEOUT    (url=https://www.youtube.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Pinterest                 TIMEOUT    (url=https://www.pinterest.com/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Twitch                    TIMEOUT    (url=https://www.twitch.tv/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Reddit                    TIMEOUT    (url=https://www.reddit.com/user/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — VK                        TIMEOUT    (url=https://vk.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — LinkedIn                  TIMEOUT    (url=https://www.linkedin.com/in/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Threads                   TIMEOUT    (url=https://www.threads.net/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Tumblr                    TIMEOUT    (url=https://somebody.tumblr.com)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Snapchat                  TIMEOUT    (url=https://www.snapchat.com/add/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — OK.ru                     TIMEOUT    (url=https://ok.ru/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Livejournal               TIMEOUT    (url=https://somebody.livejournal.com)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Ask.fm                    TIMEOUT    (url=https://ask.fm/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Mastodon                  TIMEOUT    (url=https://mastodon.social/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Myspace                   TIMEOUT    (url=https://myspace.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — dev.to                    TIMEOUT    (url=https://dev.to/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — HackerNews                TIMEOUT    (url=https://news.ycombinator.com/user?id=somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — PyPI                      TIMEOUT    (url=https://pypi.org/user/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — LeetCode                  TIMEOUT    (url=https://leetcode.com/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Keybase                   TIMEOUT    (url=https://keybase.io/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — npm                       TIMEOUT    (url=https://www.npmjs.com/~somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Telegram                  TIMEOUT    (url=https://t.me/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — ProductHunt               TIMEOUT    (url=https://www.producthunt.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — DockerHub                 TIMEOUT    (url=https://hub.docker.com/u/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Speakerdeck               TIMEOUT    (url=https://speakerdeck.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — CodePen                   TIMEOUT    (url=https://codepen.io/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — CodeWars                  TIMEOUT    (url=https://www.codewars.com/users/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Steam                     TIMEOUT    (url=https://steamcommunity.com/id/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Kaggle                    TIMEOUT    (url=https://www.kaggle.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Dailymotion               TIMEOUT    (url=https://www.dailymotion.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — HuggingFace               TIMEOUT    (url=https://huggingface.co/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Flickr                    TIMEOUT    (url=https://www.flickr.com/people/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — SoundCloud                TIMEOUT    (url=https://soundcloud.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Bandcamp                  TIMEOUT    (url=https://bandcamp.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — DeviantArt                TIMEOUT    (url=https://www.deviantart.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Last.fm                   TIMEOUT    (url=https://www.last.fm/user/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Vimeo                     TIMEOUT    (url=https://vimeo.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Replit                    TIMEOUT    (url=https://replit.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Rumble                    TIMEOUT    (url=https://rumble.com/user/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Pastebin                  TIMEOUT    (url=https://pastebin.com/u/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Mixcloud                  TIMEOUT    (url=https://www.mixcloud.com/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Unsplash                  TIMEOUT    (url=https://unsplash.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Behance                   TIMEOUT    (url=https://www.behance.net/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Dribbble                  TIMEOUT    (url=https://dribbble.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — ArtStation                TIMEOUT    (url=https://www.artstation.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Quora                     TIMEOUT    (url=https://www.quora.com/profile/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Medium                    TIMEOUT    (url=https://medium.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Chess.com                 TIMEOUT    (url=https://www.chess.com/member/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — osu!                      TIMEOUT    (url=https://osu.ppy.sh/users/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — About.me                  TIMEOUT    (url=https://about.me/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Letterboxd                TIMEOUT    (url=https://letterboxd.com/somebody/)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — PSNProfiles               TIMEOUT    (url=https://psnprofiles.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Imgur                     TIMEOUT    (url=https://imgur.com/user/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Substack                  TIMEOUT    (url=https://substack.com/@somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Patreon                   TIMEOUT    (url=https://www.patreon.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — WordPress.com             TIMEOUT    (url=https://somebody.wordpress.com)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Gravatar                  TIMEOUT    (url=https://en.gravatar.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Duolingo                  TIMEOUT    (url=https://www.duolingo.com/profile/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Fiverr                    TIMEOUT    (url=https://www.fiverr.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Trakt.tv                  TIMEOUT    (url=https://trakt.tv/users/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — AngelList                 TIMEOUT    (url=https://wellfound.com/u/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Kickstarter               TIMEOUT    (url=https://www.kickstarter.com/profile/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Lichess                   TIMEOUT    (url=https://lichess.org/@/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — SlideShare                TIMEOUT    (url=https://www.slideshare.net/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Goodreads                 TIMEOUT    (url=https://www.goodreads.com/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Untappd                   TIMEOUT    (url=https://untappd.com/user/somebody)
+2026-05-14 02:20:45  WARNING   opensleuth.modules.username — Etsy                      TIMEOUT    (url=https://www.etsy.com/shop/somebody)
+2026-05-14 02:20:45  INFO      opensleuth.modules.username — Search complete for 'somebody': 0/72 platforms returned a match.

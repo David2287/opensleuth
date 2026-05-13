@@ -1,0 +1,82 @@
+# OpenSleuth — example configuration file
+# Copy to config.yaml and fill in your values.
+# Environment variables (OPENSLEUTH_*) override any value set here.
+
+# ─────────────────────────────────────────────────────
+# HTTP settings
+# ─────────────────────────────────────────────────────
+
+# Seconds before an HTTP request times out.
+timeout: 10
+
+# User-Agent header sent with every HTTP request.
+user_agent: "OpenSleuth/1.0"
+
+# ─────────────────────────────────────────────────────
+# Module-specific toggles
+# ─────────────────────────────────────────────────────
+
+# Probe port 25/587 to confirm an e-mail address actually exists.
+# Requires the sender host to allow outbound SMTP (blocked by many ISPs/VPNs).
+smtp_check: false
+
+# Default region for phone number parsing when no +country code is supplied.
+# ISO 3166-1 alpha-2 country code, e.g. "RU", "US", "GB", "DE".
+phone_default_region: "RU"
+
+# ─────────────────────────────────────────────────────
+# GeoIP database (domain / IP module)
+# ─────────────────────────────────────────────────────
+
+# Path to a MaxMind GeoLite2-City.mmdb file.
+# Download from: https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+# If empty, the module falls back to the free ip-api.com JSON endpoint.
+geoip_db: ""
+
+# ─────────────────────────────────────────────────────
+# Wordlists (future use)
+# ─────────────────────────────────────────────────────
+
+wordlists:
+  subdomains: ""   # path to a subdomain wordlist for brute-force (not yet used)
+  usernames: ""    # path to a custom username list (not yet used)
+
+# ─────────────────────────────────────────────────────
+# Report output
+# ─────────────────────────────────────────────────────
+
+reports:
+  # Default directory for saved reports when only a filename is given to --output.
+  # Leave empty to save relative to the current working directory.
+  default_dir: "reports"
+
+  # When true, opensleuth appends a UTC timestamp to each saved filename
+  # to avoid overwriting previous reports.
+  auto_timestamp: true
+
+# ─────────────────────────────────────────────────────
+# API keys
+# ─────────────────────────────────────────────────────
+# Modules degrade gracefully when keys are absent — they skip the
+# relevant check and record a warning in the "errors" list.
+
+api_keys:
+  # HaveIBeenPwned v3 — breach lookups for the email module.
+  # Get a key at: https://haveibeenpwned.com/API/Key
+  haveibeenpwned: ""
+
+  # emailrep.io — email reputation for the email module.
+  # Free-tier key available at: https://emailrep.io/key
+  emailrep: ""
+
+  # numverify.com — carrier / line-type lookup for the phone module.
+  # Free plan available at: https://numverify.com
+  numverify: ""
+
+  # Shodan — reserved for a future network intelligence module.
+  # https://account.shodan.io
+  shodan: ""
+
+  # Hunter.io — reserved for a future e-mail discovery module.
+  # https://hunter.io/api-keys
+  hunter_io: ""

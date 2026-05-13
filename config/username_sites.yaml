@@ -1,0 +1,675 @@
+# OpenSleuth — Username Site Definitions
+#
+# Each entry supports the following fields:
+#   name             : Display name of the site
+#   url_template     : URL with {username} placeholder
+#   check_method     : "status_code" | "contains_string" | "regex"
+#   status_not_found : [list of HTTP codes] meaning absent  (status_code method)
+#   error_strings    : [list of strings] in body meaning absent  (contains_string method)
+#   regex_not_found  : regex pattern in body meaning absent  (regex method)
+#   redirect_chain   : true (default) to follow redirects; false to check initial response
+#   final_url_pattern: if the final URL after redirects matches this regex → absent
+#
+# Sources: Sherlock, Maigret, WhatsMyName, manual verification.
+# --------------------------------------------------------------------------
+
+sites:
+
+  # ── Major Social Networks ─────────────────────────────────────────────────
+
+  - name: Twitter / X
+    url_template: "https://twitter.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "This account doesn't exist"
+      - "Hmm...this page doesn't exist"
+
+  - name: Instagram
+    url_template: "https://www.instagram.com/{username}/"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, this page isn't available."
+      - "The link you followed may be broken"
+
+  - name: TikTok
+    url_template: "https://www.tiktok.com/@{username}"
+    check_method: contains_string
+    error_strings:
+      - "Couldn't find this account"
+      - "Find friends on TikTok"
+
+  - name: YouTube
+    url_template: "https://www.youtube.com/@{username}"
+    check_method: contains_string
+    error_strings:
+      - "This page isn't available."
+      - "This channel doesn't exist"
+
+  - name: Facebook
+    url_template: "https://www.facebook.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "isn't available"
+      - "This content isn't available right now"
+      - "Page Not Found"
+
+  - name: Pinterest
+    url_template: "https://www.pinterest.com/{username}/"
+    check_method: contains_string
+    error_strings:
+      - "The resource you requested could not be found"
+      - "isn't available"
+
+  - name: Snapchat
+    url_template: "https://www.snapchat.com/add/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: LinkedIn
+    url_template: "https://www.linkedin.com/in/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page not found"
+      - "This LinkedIn Page doesn't exist"
+    final_url_pattern: "authwall"
+
+  - name: Reddit
+    url_template: "https://www.reddit.com/user/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, nobody on Reddit goes by that name."
+      - "page not found"
+
+  - name: Tumblr
+    url_template: "https://{username}.tumblr.com"
+    check_method: contains_string
+    error_strings:
+      - "There's nothing here."
+      - "page you're looking for doesn't exist"
+
+  - name: VK
+    url_template: "https://vk.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "This page is not available"
+
+  - name: Twitch
+    url_template: "https://www.twitch.tv/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry. Unless you've got a time machine"
+      - "doesn't exist, yet"
+
+  - name: Mastodon
+    url_template: "https://mastodon.social/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Threads
+    url_template: "https://www.threads.net/@{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, this page isn't available"
+
+  - name: Telegram
+    url_template: "https://t.me/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, this user doesn't seem to exist."
+      - "If you have Telegram, you can contact"
+
+  - name: OK.ru
+    url_template: "https://ok.ru/{username}"
+    check_method: contains_string
+    error_strings:
+      - "not found"
+      - "страница не найдена"
+
+  - name: Myspace
+    url_template: "https://myspace.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page Not Found"
+      - "isn't here"
+
+  - name: MeWe
+    url_template: "https://mewe.com/i/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Minds
+    url_template: "https://www.minds.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Gab
+    url_template: "https://gab.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: TruthSocial
+    url_template: "https://truthsocial.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Gettr
+    url_template: "https://gettr.com/user/{username}"
+    check_method: contains_string
+    error_strings:
+      - "user not found"
+      - "404"
+
+  - name: Clubhouse
+    url_template: "https://www.clubhouse.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Badoo
+    url_template: "https://badoo.com/en/{username}/"
+    check_method: contains_string
+    error_strings:
+      - "Page Not Found"
+      - "profile not found"
+
+  - name: Foursquare
+    url_template: "https://foursquare.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Flipboard
+    url_template: "https://flipboard.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Mix.com
+    url_template: "https://mix.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page not found"
+      - "404"
+
+  - name: Livejournal
+    url_template: "https://{username}.livejournal.com"
+    check_method: contains_string
+    error_strings:
+      - "Journal not found"
+      - "No journal found"
+
+  - name: Ask.fm
+    url_template: "https://ask.fm/{username}"
+    check_method: contains_string
+    error_strings:
+      - "This user doesn't exist"
+      - "Page not found"
+
+  # ── Developer & Tech ──────────────────────────────────────────────────────
+
+  - name: GitHub
+    url_template: "https://github.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: GitLab
+    url_template: "https://gitlab.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Bitbucket
+    url_template: "https://bitbucket.org/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: dev.to
+    url_template: "https://dev.to/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: HackerNews
+    url_template: "https://news.ycombinator.com/user?id={username}"
+    check_method: contains_string
+    error_strings:
+      - "No such user."
+
+  - name: ProductHunt
+    url_template: "https://www.producthunt.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Keybase
+    url_template: "https://keybase.io/{username}"
+    check_method: contains_string
+    error_strings:
+      - '"them":[]'
+      - "Not found"
+
+  - name: Steam
+    url_template: "https://steamcommunity.com/id/{username}"
+    check_method: contains_string
+    error_strings:
+      - "The specified profile could not be found."
+
+  - name: npm
+    url_template: "https://www.npmjs.com/~{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: PyPI
+    url_template: "https://pypi.org/user/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: HuggingFace
+    url_template: "https://huggingface.co/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: DockerHub
+    url_template: "https://hub.docker.com/u/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: CodePen
+    url_template: "https://codepen.io/{username}"
+    check_method: contains_string
+    error_strings:
+      - "isn't a CodePen user"
+      - "404"
+
+  - name: CodeWars
+    url_template: "https://www.codewars.com/users/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: HackerRank
+    url_template: "https://www.hackerrank.com/{username}"
+    check_method: regex
+    regex_not_found: "Page Not Found|404|profile.*not.*found"
+
+  - name: LeetCode
+    url_template: "https://leetcode.com/{username}/"
+    check_method: contains_string
+    error_strings:
+      - "does not exist"
+      - "user not found"
+
+  - name: Kaggle
+    url_template: "https://www.kaggle.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Replit
+    url_template: "https://replit.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: SourceForge
+    url_template: "https://sourceforge.net/u/{username}/profile/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Launchpad
+    url_template: "https://launchpad.net/~{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Codecademy
+    url_template: "https://www.codecademy.com/profiles/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: freeCodeCamp
+    url_template: "https://www.freecodecamp.org/news/author/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Coderwall
+    url_template: "https://coderwall.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Speakerdeck
+    url_template: "https://speakerdeck.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Hackaday.io
+    url_template: "https://hackaday.io/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Thingiverse
+    url_template: "https://www.thingiverse.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "User not found"
+      - "does not exist"
+
+  - name: Instructables
+    url_template: "https://www.instructables.com/member/{username}/"
+    check_method: contains_string
+    error_strings:
+      - "page not found"
+      - "user not found"
+
+  - name: Pastebin
+    url_template: "https://pastebin.com/u/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Music & Audio ─────────────────────────────────────────────────────────
+
+  - name: SoundCloud
+    url_template: "https://soundcloud.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "We can't find that user."
+      - "page doesn't exist"
+
+  - name: Spotify
+    url_template: "https://open.spotify.com/user/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page not found"
+      - "Couldn't find"
+
+  - name: Bandcamp
+    url_template: "https://bandcamp.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Mixcloud
+    url_template: "https://www.mixcloud.com/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Last.fm
+    url_template: "https://www.last.fm/user/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Audiomack
+    url_template: "https://audiomack.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Video ─────────────────────────────────────────────────────────────────
+
+  - name: Vimeo
+    url_template: "https://vimeo.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Dailymotion
+    url_template: "https://www.dailymotion.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "page you're looking for doesn't exist"
+      - "Page not found"
+
+  - name: Rumble
+    url_template: "https://rumble.com/user/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Photography & Visual Art ──────────────────────────────────────────────
+
+  - name: Flickr
+    url_template: "https://www.flickr.com/people/{username}"
+    check_method: contains_string
+    error_strings:
+      - "That page doesn't exist"
+      - "Page Not Found"
+
+  - name: DeviantArt
+    url_template: "https://www.deviantart.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: ArtStation
+    url_template: "https://www.artstation.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Behance
+    url_template: "https://www.behance.net/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Dribbble
+    url_template: "https://dribbble.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: 500px
+    url_template: "https://500px.com/p/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Unsplash
+    url_template: "https://unsplash.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Sketchfab
+    url_template: "https://sketchfab.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Imgur
+    url_template: "https://imgur.com/user/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: We Heart It
+    url_template: "https://weheartit.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "We couldn't find the page you're looking for"
+      - "Oops"
+
+  - name: 9GAG
+    url_template: "https://9gag.com/u/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Oops! User not found"
+      - "doesn't exist"
+
+  # ── Blogging & Writing ────────────────────────────────────────────────────
+
+  - name: Medium
+    url_template: "https://medium.com/@{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page not found"
+      - "404"
+
+  - name: Substack
+    url_template: "https://substack.com/@{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Patreon
+    url_template: "https://www.patreon.com/{username}"
+    check_method: contains_string
+    error_strings:
+      - "We couldn't find that page"
+      - "404"
+
+  - name: Wattpad
+    url_template: "https://www.wattpad.com/user/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, we couldn't find what you were looking for"
+      - "user not found"
+
+  - name: About.me
+    url_template: "https://about.me/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: WordPress.com
+    url_template: "https://{username}.wordpress.com"
+    check_method: contains_string
+    error_strings:
+      - "doesn't exist"
+      - "site you were looking for"
+
+  - name: Blogspot
+    url_template: "https://{username}.blogspot.com"
+    check_method: contains_string
+    error_strings:
+      - "Blog has been removed"
+      - "Sorry, the blog at"
+      - "This blog does not exist"
+
+  - name: Gravatar
+    url_template: "https://en.gravatar.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Disqus
+    url_template: "https://disqus.com/by/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Scribd
+    url_template: "https://www.scribd.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: SlideShare
+    url_template: "https://www.slideshare.net/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Q&A & Forums ──────────────────────────────────────────────────────────
+
+  - name: Quora
+    url_template: "https://www.quora.com/profile/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page Not Found"
+      - "doesn't exist"
+
+  # ── Gaming ────────────────────────────────────────────────────────────────
+
+  - name: Chess.com
+    url_template: "https://www.chess.com/member/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Lichess
+    url_template: "https://lichess.org/@/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Roblox
+    url_template: "https://www.roblox.com/user.aspx?username={username}"
+    check_method: contains_string
+    error_strings:
+      - "Page cannot be found"
+      - "User not found"
+
+  - name: osu!
+    url_template: "https://osu.ppy.sh/users/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: PSNProfiles
+    url_template: "https://psnprofiles.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Minecraft NameMC
+    url_template: "https://namemc.com/profile/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Books & Film ──────────────────────────────────────────────────────────
+
+  - name: Goodreads
+    url_template: "https://www.goodreads.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Letterboxd
+    url_template: "https://letterboxd.com/{username}/"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Trakt.tv
+    url_template: "https://trakt.tv/users/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Professional & Freelance ──────────────────────────────────────────────
+
+  - name: AngelList
+    url_template: "https://wellfound.com/u/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Kickstarter
+    url_template: "https://www.kickstarter.com/profile/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Fiverr
+    url_template: "https://www.fiverr.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Academia.edu
+    url_template: "https://independent.academia.edu/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: ResearchGate
+    url_template: "https://www.researchgate.net/profile/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Page not found"
+      - "profile not found"
+
+  # ── Commerce & Lifestyle ──────────────────────────────────────────────────
+
+  - name: Etsy
+    url_template: "https://www.etsy.com/shop/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Poshmark
+    url_template: "https://poshmark.com/closet/{username}"
+    check_method: contains_string
+    error_strings:
+      - "Sorry, the closet you're looking for doesn't exist"
+      - "Page not found"
+
+  - name: OnlyFans
+    url_template: "https://onlyfans.com/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Fitness & Hobbies ─────────────────────────────────────────────────────
+
+  - name: Duolingo
+    url_template: "https://www.duolingo.com/profile/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: Untappd
+    url_template: "https://untappd.com/user/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  - name: MyFitnessPal
+    url_template: "https://www.myfitnesspal.com/profile/{username}"
+    check_method: status_code
+    status_not_found: [404]
+
+  # ── Package Registries / Identity ────────────────────────────────────────
+
+  - name: HuggingFace (org)
+    url_template: "https://huggingface.co/organizations/{username}"
+    check_method: status_code
+    status_not_found: [404]

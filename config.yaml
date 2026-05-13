@@ -1,0 +1,36 @@
+# OpenSleuth configuration
+# All fields are optional — built-in defaults are used for any missing key.
+
+# Path to the username site-list YAML (relative to working directory or absolute).
+# When absent or unreadable, the module falls back to its hardcoded 70-platform list.
+username_sites: "config/username_sites.yaml"
+
+timeout: 10
+user_agent: "OpenSleuth/1.0"
+
+# Wordlist paths (used by brute-force / enumeration modules)
+wordlists:
+  subdomains: ""
+  usernames: ""
+
+# API keys (leave blank or omit to skip the corresponding service)
+# Set to true to enable the SMTP RCPT-TO existence probe (port 25/587)
+smtp_check: false
+
+# Path to the GeoLite2-City.mmdb file (download from https://dev.maxmind.com/geoip/geolite2-free-geolocation-data)
+# Leave blank to use the ip-api.com fallback (no key required, 45 req/min limit)
+geoip_db: ""
+
+# Default region assumed when a phone number has no country prefix (ISO 3166-1 alpha-2)
+phone_default_region: "RU"
+
+reports:
+  default_dir: "reports"   # bare filenames passed to --output land here
+  auto_timestamp: true     # reserved for future auto-naming feature
+
+api_keys:
+  shodan: ""
+  hunter_io: ""
+  numverify: ""
+  haveibeenpwned: ""   # https://haveibeenpwned.com/API/Key
+  emailrep: ""         # https://emailrep.io/key

@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "opensleuth"
+version = "0.1.0"
+description = "Open-source OSINT CLI toolkit for username, email, domain, and phone investigation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "OpenSleuth" }]
+keywords = ["osint", "security", "reconnaissance", "cli", "infosec"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Internet",
+]
+dependencies = [
+    "requests>=2.31",
+    "pyyaml>=6.0",
+    "dnspython>=2.4",
+    "urllib3>=2.0",
+    "python-whois>=0.9",
+    "phonenumbers>=8.13",
+    "beautifulsoup4>=4.12",
+]
+
+[project.optional-dependencies]
+geoip = [
+    "geoip2>=4.8",
+]
+full = [
+    "geoip2>=4.8",
+    "pycountry>=23.12",
+]
+dev = [
+    "pytest>=7.4",
+    "pytest-mock>=3.12",
+    "geoip2>=4.8",
+    "pycountry>=23.12",
+]
+
+[project.scripts]
+opensleuth = "opensleuth.main:main"
+
+[project.urls]
+Homepage   = "https://github.com/opensleuth/opensleuth"
+Repository = "https://github.com/opensleuth/opensleuth"
+Issues     = "https://github.com/opensleuth/opensleuth/issues"
+
+[tool.setuptools.packages.find]
+where   = ["."]
+include = ["opensleuth*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts   = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["opensleuth"]
+omit   = ["tests/*"]
